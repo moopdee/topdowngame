@@ -391,10 +391,10 @@ window.addEventListener('keydown', (e) => {
     
     let dx = 0, dy = 0;
     switch (e.key) {
-        case 'w': case 'ArrowUp': dy = -1; break;
-        case 's': case 'ArrowDown': dy = 1; break;
-        case 'a': case 'ArrowLeft': dx = -1; break;
-        case 'd': case 'ArrowRight': dx = 1; break;
+        case 'w': case 'ArrowUp': dy = -1; e.preventDefault(); break;
+        case 's': case 'ArrowDown': dy = 1; e.preventDefault(); break;
+        case 'a': case 'ArrowLeft': dx = -1; e.preventDefault(); break;
+        case 'd': case 'ArrowRight': dx = 1; e.preventDefault(); break;
         default: return;
     }
 
