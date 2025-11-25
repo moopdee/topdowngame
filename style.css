@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars */
+    background-color: #000; /* Black background for space feel */
+}
+
+canvas {
+    display: block; /* Remove extra space below canvas */
+    background-color: #111; /* Dark background for the game area */
+    margin: 0 auto; /* Center the canvas */
+}
